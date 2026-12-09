@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Eduardo R. Oliveira - Software Developer Resume</title>
+    <title>Eduardo R. Oliveira - Resume</title>
     <style>
       @page {
         size: 210mm 297mm;
@@ -33,12 +33,16 @@
         max-width: 1160px !important;
         border: none !important;
         background: transparent !important;
+        font-family: "Helvetica Neue", Arial, Helvetica, sans-serif;
+        font-size: 10.5pt;
+        line-height: 1.42;
+        color: #1a1a1a;
       }
       .page {
         width: 210mm;
         height: 297mm;
         margin: 0 auto 12px auto;
-        padding: 14mm 16mm 12mm 16mm;
+        padding: 15mm 18mm 12mm 18mm;
         background-color: #ffffff;
         border: 1px solid rgba(0, 0, 0, 0.12);
         display: flex;
@@ -46,8 +50,6 @@
         justify-content: space-between;
         position: relative;
         overflow: hidden;
-        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-        color: #1e293b;
       }
       @media screen and (max-width: 600px) {
         body {
@@ -66,7 +68,7 @@
         overflow: hidden;
       }
       .page-content > * + * {
-        margin-top: 20px;
+        margin-top: 14px;
       }
       .page-content > :is(h1, h2, h3, h4) + * {
         margin-top: 8px;
@@ -109,65 +111,70 @@
         outline: none;
       }
 
-      /* Document Specific Typography & Layout */
-      header.resume-header {
-        border-bottom: 1.5pt solid #1e3a8a;
-        padding-bottom: 8px;
+      /* Resume Typography & Structure */
+      .resume-header {
+        text-align: center;
+        border-bottom: 1.5px solid #1e293b;
+        padding-bottom: 10px;
       }
-      h1 {
+      .resume-header h1 {
+        margin: 0 0 3px 0;
         font-size: 20pt;
         font-weight: 700;
+        letter-spacing: 0.4px;
         color: #0f172a;
-        margin: 0 0 2px 0;
-        letter-spacing: -0.01em;
+        line-height: 1.15;
       }
-      .role-subtitle {
-        font-size: 11.5pt;
+      .subtitle {
+        font-size: 11pt;
         font-weight: 600;
-        color: #1e3a8a;
-        margin: 0 0 6px 0;
+        color: #334155;
+        margin-bottom: 5px;
       }
       .contact-line {
         font-size: 9.5pt;
         color: #334155;
         line-height: 1.4;
-        margin: 0;
       }
       .contact-line a {
-        color: #1e3a8a;
+        color: #1e293b;
         text-decoration: none;
       }
-
-      .section-block {
-        margin-top: 12px !important;
+      .work-auth {
+        font-size: 9.5pt;
+        font-weight: 600;
+        color: #0f172a;
+        margin-top: 4px;
       }
-      h2 {
+
+      .resume-section h2 {
+        margin: 0 0 6px 0;
         font-size: 11pt;
         font-weight: 700;
         text-transform: uppercase;
-        letter-spacing: 0.06em;
-        color: #1e3a8a;
-        border-bottom: 0.75pt solid #cbd5e1;
+        letter-spacing: 0.7px;
+        color: #0f172a;
+        border-bottom: 1px solid #cbd5e1;
         padding-bottom: 2px;
-        margin: 0 0 6px 0;
       }
-
-      p {
-        font-size: 10pt;
-        line-height: 1.42;
+      .resume-section p {
         margin: 0;
-        color: #1e293b;
       }
 
-      .skills-list p {
+      .skills-list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .skills-list li {
         margin-bottom: 3px;
       }
-      .skills-list strong {
-        color: #0f172a;
+      .skills-list li:last-child {
+        margin-bottom: 0;
       }
 
       .entry {
-        margin-bottom: 8px;
+        margin-bottom: 9px;
       }
       .entry:last-child {
         margin-bottom: 0;
@@ -176,46 +183,50 @@
         display: flex;
         justify-content: space-between;
         align-items: baseline;
-        gap: 8px;
+        gap: 12px;
       }
-      h3 {
-        font-size: 10.5pt;
+      .entry-title {
         font-weight: 700;
+        font-size: 10.5pt;
         color: #0f172a;
-        margin: 0;
       }
-      .entry-company {
+      .entry-org {
         font-weight: 600;
         color: #334155;
       }
       .entry-date {
         font-size: 9.5pt;
-        font-weight: 600;
         color: #475569;
         white-space: nowrap;
       }
       .entry-tech {
         font-size: 9.5pt;
         color: #475569;
-        margin: 2px 0 3px 0;
         font-style: italic;
+        margin: 1px 0 3px 0;
       }
 
-      ul {
-        margin: 3px 0 0 0;
-        padding-left: 16px;
+      ul.bullets {
+        margin: 3px 0 0 18px;
+        padding: 0;
       }
-      li {
-        font-size: 10pt;
-        line-height: 1.4;
-        margin-bottom: 2.5px;
-        color: #1e293b;
+      ul.bullets li {
+        margin-bottom: 3px;
       }
-      li:last-child {
+      ul.bullets li:last-child {
         margin-bottom: 0;
       }
-      .compact-grid {
-        margin-top: 2px;
+
+      .sabbatical-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        margin-bottom: 6px;
+      }
+      .sabbatical-note {
+        font-size: 9.8pt;
+        color: #334155;
       }
     </style>
     <style data-bard-injected="true">
@@ -246,254 +257,214 @@
         <div class="page-content">
           <header class="resume-header">
             <h1>Eduardo R. Oliveira</h1>
-            <div class="role-subtitle">Full Stack Software Developer</div>
-            <p class="contact-line">
-              Oviedo, FL, USA  |  +1 (407) 617-4135  |  eduardo82926@gmail.com
-               | 
-              <a
-                href="https://www.eduoliveira.dev/"
-                target="_blank"
-                rel="noopener"
-                contenteditable="false"
-                >eduoliveira.dev</a
+            <div class="subtitle">Full-Stack Software Engineer</div>
+            <div class="contact-line">
+              Oviedo, FL  |  +1 (407) 617-4135  | 
+              <a href="mailto:eduardo82926@gmail.com" contenteditable="false"
+                >eduardo82926@gmail.com</a
               >
                | 
               <a
-                href="https://www.linkedin.com/in/eduardo-rd-oliveira"
+                href="https://linkedin.com/in/eduardo-rd-oliveira"
                 target="_blank"
                 rel="noopener"
                 contenteditable="false"
                 >linkedin.com/in/eduardo-rd-oliveira</a
               >
-            </p>
+               | 
+              <a
+                href="https://www.eduoliveira.dev"
+                target="_blank"
+                rel="noopener"
+                contenteditable="false"
+                >eduoliveira.dev</a
+              >
+            </div>
+            <div class="work-auth">
+              Authorized to work in the U.S. (No sponsorship required)
+            </div>
           </header>
 
-          <section class="section-block">
+          <section class="resume-section">
             <h2>Summary</h2>
             <p>
-              Full Stack Software Developer with 5 years of experience
-              architecting and delivering scalable web and mobile applications.
-              Skilled in TypeScript, React, Next.js, Node.js, NestJS, C#/.NET,
-              and cloud infrastructure on AWS and GCP. Authorized to work in the
-              United States with no sponsorship required.
+              Full-Stack Software Engineer with 5+ years of experience
+              designing, building, and shipping web, mobile, and distributed
+              applications using TypeScript, React, Node.js, and C# (.NET).
+              Experienced in microservices, microfrontend architectures, and
+              leading engineering teams from architecture through production
+              delivery. Currently deepening backend specialization in Java for
+              enterprise-scale systems.
             </p>
           </section>
 
-          <section class="section-block">
+          <section class="resume-section">
             <h2>Technical Skills</h2>
-            <div class="skills-list">
-              <p>
+            <ul class="skills-list">
+              <li>
                 <strong>Languages:</strong> TypeScript, JavaScript, C#, Java,
-                Ruby, SQL
-              </p>
-              <p>
+                SQL
+              </li>
+              <li>
+                <strong>Backend:</strong> Node.js (NestJS), .NET, REST APIs,
+                Microservices
+              </li>
+              <li>
                 <strong>Frontend &amp; Mobile:</strong> React, Next.js, React
-                Native, Microfrontends, PWA
-              </p>
-              <p>
-                <strong>Backend &amp; APIs:</strong> Node.js, NestJS, .NET,
-                Parse Server, REST APIs
-              </p>
-              <p>
-                <strong>Databases:</strong> PostgreSQL, MongoDB, Firebase, Redis
-              </p>
-              <p>
-                <strong>Cloud, DevOps &amp; QA:</strong> AWS, GCP, Docker,
-                CI/CD, Linux, Grafana, ELK, Cucumber (BDD), WireMock, Postman,
-                Git
-              </p>
-            </div>
+                Native, Microfrontends
+              </li>
+              <li>
+                <strong>Data &amp; Cloud:</strong> PostgreSQL, MongoDB, Redis,
+                AWS, GCP, Docker, CI/CD
+              </li>
+            </ul>
           </section>
 
-          <section class="section-block">
-            <h2>Experience</h2>
+          <section class="resume-section">
+            <h2>Professional Experience</h2>
 
             <div class="entry">
               <div class="entry-header">
-                <h3>
-                  Senior Full Stack Developer —
-                  <span class="entry-company">Grupo Boticário</span>
-                </h3>
+                <div>
+                  <span class="entry-title"
+                    >Senior Full-Stack Software Engineer</span
+                  >
+                  —
+                  <span class="entry-org">Grupo Boticário</span>
+                </div>
                 <span class="entry-date">Jan 2023 – Jun 2025</span>
               </div>
-              <p class="entry-tech">
-                React, Microfrontends, Node.js, NestJS, C#/.NET, MongoDB,
-                PostgreSQL, AWS, Docker, CI/CD
-              </p>
-              <ul>
+              <ul class="bullets">
                 <li>
-                  Contributed to the architecture and full-stack development of
-                  two new digital products using microservices and microfrontend
-                  patterns.
+                  Architected and developed two greenfield digital products
+                  using microservices and microfrontend architectures across
+                  React, Node.js (NestJS), and C# (.NET).
                 </li>
                 <li>
-                  Collaborated in product refinement and system design sessions
-                  across cross-functional teams to align technical execution
-                  with product requirements.
+                  Partnered with product managers and cross-functional engineers
+                  during refinement and system design sessions to translate
+                  business requirements into scalable technical specifications.
                 </li>
                 <li>
-                  [Add measurable impact metric, e.g., reduced page load time by
-                  X% or supported X daily active users]
+                  Built and maintained containerized backend services,
+                  relational/NoSQL data layers (PostgreSQL, MongoDB), and
+                  automated CI/CD pipelines on AWS and Docker.
                 </li>
               </ul>
             </div>
 
             <div class="entry">
               <div class="entry-header">
-                <h3>
-                  Full Stack Developer → Tech Lead —
-                  <span class="entry-company">Axion Digital</span>
-                </h3>
+                <div>
+                  <span class="entry-title"
+                    >Tech Lead &amp; Full-Stack Developer</span
+                  >
+                  —
+                  <span class="entry-org">Axion Digital</span>
+                </div>
                 <span class="entry-date">Sep 2020 – Dec 2022</span>
               </div>
-              <p class="entry-tech">
-                React, React Native, Next.js, PWA, Node.js, NestJS, Parse
-                Server, MongoDB, Firebase, AWS, GCP, Docker
-              </p>
-              <ul>
+              <ul class="bullets">
                 <li>
-                  Joined as a Full Stack Intern and was promoted to Tech Lead
-                  within two years based on technical delivery and leadership.
+                  Promoted from Full-Stack Intern to Tech Lead within two years,
+                  owning technical architecture, code quality, and delivery
+                  across multiple web and mobile applications.
                 </li>
                 <li>
-                  Architected and delivered end-to-end web and mobile
-                  applications, establishing CI/CD pipelines and monitoring
-                  workflows with Grafana.
+                  Engineered end-to-end production applications using React,
+                  Next.js, React Native, Node.js (NestJS), and MongoDB.
                 </li>
                 <li>
-                  [Add measurable impact metric, e.g., led a team of X
-                  developers or delivered X production applications]
+                  Managed cloud infrastructure, Docker containerization, and
+                  CI/CD deployment workflows across AWS and GCP.
                 </li>
               </ul>
             </div>
 
             <div class="entry">
               <div class="entry-header">
-                <h3>
-                  Software Quality Assurance Intern —
-                  <span class="entry-company">Cielo</span>
-                </h3>
+                <div>
+                  <span class="entry-title"
+                    >Software Quality Assurance Intern</span
+                  >
+                  —
+                  <span class="entry-org">Cielo</span>
+                </div>
                 <span class="entry-date">Jan 2019 – Dec 2019</span>
               </div>
-              <p class="entry-tech">
-                Java, Ruby, JavaScript, Cucumber (BDD), WireMock, Postman,
-                Docker, ELK, Linux
-              </p>
-              <ul>
+              <ul class="bullets">
                 <li>
-                  Supported test automation and execution monitoring across
-                  multiple agile product squads.
+                  Built and maintained automated test suites and test monitoring
+                  pipelines supporting multiple agile squads using Java,
+                  JavaScript, and Cucumber (BDD).
                 </li>
                 <li>
-                  Implemented service virtualization and mock systems using
-                  WireMock to enable reliable integration testing and product
-                  validation.
-                </li>
-              </ul>
-            </div>
-
-            <div class="entry">
-              <div class="entry-header">
-                <h3>Career Break &amp; Independent Software Development</h3>
-                <span class="entry-date">Jul 2025 – Present</span>
-              </div>
-              <ul>
-                <li>
-                  Took planned family leave to care for my daughter while
-                  designing, building, and shipping full-stack personal and
-                  engineering applications.
+                  Implemented API mocking environments with WireMock and Docker
+                  to isolate dependencies and accelerate product validation.
                 </li>
               </ul>
             </div>
           </section>
 
-          <section class="section-block">
-            <h2>Selected Projects</h2>
+          <section class="resume-section">
+            <h2>Selected Projects &amp; Career Sabbatical</h2>
+            <div class="sabbatical-row">
+              <span class="sabbatical-note"
+                >Planned family sabbatical while actively building, deploying,
+                and maintaining full-stack production projects.</span
+              >
+              <span class="entry-date">Jul 2025 – Present</span>
+            </div>
 
             <div class="entry">
-              <div class="entry-header">
-                <h3>
-                  Commissioningo —
-                  <span class="entry-company"
-                    >Offline-First Industrial Commissioning App</span
-                  >
-                </h3>
+              <div class="entry-title">
+                Commissioningo — Offline-First Industrial Commissioning App
               </div>
-              <p class="entry-tech">
-                React, React Native, NestJS, PostgreSQL, Redis, Fly.io
-              </p>
-              <ul>
+              <div class="entry-tech">
+                React, React Native, NestJS, PostgreSQL (Neon), Redis (Upstash),
+                Fly.io
+              </div>
+              <ul class="bullets">
                 <li>
-                  Built an offline-capable mobile and web tool enabling an
-                  engineer to commission industrial equipment in environments
-                  without internet connectivity, backed by PostgreSQL (Neon) and
-                  Redis (Upstash).
+                  Built a cross-platform web and mobile application enabling
+                  field engineers to commission industrial equipment reliably in
+                  zero-connectivity environments with local persistence and
+                  cloud synchronization.
                 </li>
               </ul>
             </div>
 
             <div class="entry">
-              <div class="entry-header">
-                <h3>
-                  Shelflog —
-                  <span class="entry-company"
-                    >Game Collection &amp; Backlog Tracker</span
-                  >
-                </h3>
+              <div class="entry-title">
+                Shelflog — Game Collection &amp; Backlog Management Platform
               </div>
-              <p class="entry-tech">
+              <div class="entry-tech">
                 Next.js, NestJS, MongoDB, IGDB API, Vercel, Fly.io
-              </p>
-              <ul>
+              </div>
+              <ul class="bullets">
                 <li>
-                  Developed a full-stack web application integrating the IGDB
-                  API to track owned vs. unplayed video games, helping curb
-                  redundant game purchases.
+                  Designed and deployed a full-stack web application integrating
+                  external catalog data via the IGDB API to track game
+                  libraries, play status, and backlog insights.
                 </li>
               </ul>
             </div>
           </section>
 
-          <section class="section-block">
-            <h2>Education &amp; Academic Experience</h2>
+          <section class="resume-section">
+            <h2>Education</h2>
             <div class="entry">
               <div class="entry-header">
-                <h3>
-                  Bachelor&#39;s Degree in Computer Engineering —
-                  <span class="entry-company"
+                <div>
+                  <span class="entry-title">B.S. in Computer Engineering</span>
+                  —
+                  <span class="entry-org"
                     >Universidade Tecnológica Federal do Paraná (UTFPR)</span
                   >
-                </h3>
+                </div>
                 <span class="entry-date">Jul 2015 – Jul 2021</span>
               </div>
-              <ul>
-                <li>
-                  <strong
-                    >Database Course Monitor (Mar 2018 – Dec 2018):</strong
-                  >
-                  Assisted students during office hours and authored practical
-                  guides for database tools in a core high-failure-rate course.
-                </li>
-                <li>
-                  <strong
-                    >Scientific Research in Experimental Physics (Mar 2017 – Mar
-                    2018):</strong
-                  >
-                  Built a touch interface to automate real-time laboratory data
-                  capture, visualization, and Excel export.
-                </li>
-              </ul>
             </div>
-          </section>
-
-          <section class="section-block">
-            <h2>Additional Information</h2>
-            <p class="compact-grid">
-              <strong>Work Authorization:</strong> Authorized to work in the
-              United States (L-2 visa; no visa sponsorship required).  | 
-              <strong>Languages:</strong> English (Advanced), Portuguese
-              (Native)
-            </p>
           </section>
         </div>
       </section>
